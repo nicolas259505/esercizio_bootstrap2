@@ -1,0 +1,186 @@
+.navbar{
+    z-index: 1 !important;
+}
+
+.logo{
+    width: 75px;
+    height: 75px;
+}
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none ;
+    color: black !important;
+}
+
+.nome{
+    font-size: 250px;
+    font-family: 'EB Garamond', serif;
+    font-weight: 700;
+    color: rgb(rgb(22, 22, 22), rgb(18, 19, 18), rgb(23, 23, 24));
+    
+}
+.sfondo{
+    background-image: linear-gradient(-45deg, white, lightgray, gray, darkgray, black);
+    height: 100vh;
+    animation-name: gradiente;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    background-size: 300% 300%;
+}
+
+@keyframes gradiente{
+     0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+/* .locandina{
+    height: 700px;
+    width: 500px;
+} */
+
+.email{
+   box-sizing: border-box;
+   font-size: 16px;
+   border: 1px solid #ccc;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+.password{
+    box-sizing: border-box;
+   font-size: 16px;
+   border: 1px solid #ccc;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+.form{
+    margin-top: 150px;
+}
+
+.icona{
+    font-size: 30px;
+    color: white;
+    margin-left: 25px;
+}
+
+/* .iva{
+    font-size: 50px;
+    margin-left: 25px;
+} */
+
+.card{
+    
+    border: none;
+}
+
+
+/* .carosello{
+    position: unset ;
+}
+.carousel-inner{
+    position: unset ;
+}
+
+.carousel-item{
+    position: unset ; 
+} */
+/* .card-body{
+    height: 450px;
+} */
+
+@media (max-width: 1024px ) {
+    .nome {
+        font-size: 70px;
+    }
+
+    .sfondo {
+        background-image: linear-gradient(-45deg, white, lightgray, gray, darkgray, black);
+        height: 100vh;
+        animation-name: gradiente;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+        background-size: 300% 300%;
+    }
+    /* .locandina {
+        height: 350px;
+        width: 250px;
+    } */
+    .form {
+        margin-top: 50px;
+    }
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+    .icona {
+        font-size: 20px;
+        margin-left: 10px;
+    }
+    .iva {
+        font-size: 15px;
+        margin-left: 10px;
+    }
+    
+}
+
+@media (min-width: 1440px ){
+
+    .locandina{
+        height: 650px;
+        width: 450px;
+    }
+    
+/* .email{
+   box-sizing: border-box;
+   font-size: 60px;
+   border: 1px solid #ccc;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+.password{
+    box-sizing: border-box;
+   font-size: 60px;
+   border: 1px solid #ccc;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 50px;
+}
+
+.lista{
+    font-size: 50px;
+} 
+.barra{
+    height: 100px;
+    width: 500px;
+    font-size: 50px;
+}
+.cons{
+    font-size: 150px;
+}
+ */
+
+
+}
+
+
+
+
+
